@@ -17,6 +17,13 @@ For Example:
 end$        matches a string that ends with end
 ^The end$   exact string match (starts and ends with The end)
 roar        matches any string that has the text roar in it
+
+3 main purposes
+1. Testing
+
+* Built-in Javascript
+
+
 Summary:
 * data validation (for example check if a time string i well-formed)
 * data scraping (especially web scraping, find all pages that contain a certain set of words eventually in a specific order)

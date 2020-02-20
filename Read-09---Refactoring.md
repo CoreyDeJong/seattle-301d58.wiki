@@ -17,5 +17,5 @@ Higher-order functions
 ## Refactoring JavaScript for Performance and Readability
  - Return early from functions
  - Cache variables so functions can be read like sentences
- - heck for Web APIs before implementing your own functionality
+ - Check for Web APIs before implementing your own functionality
 
